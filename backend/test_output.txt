@@ -1,0 +1,332 @@
+◇ injected env (5) from .env // tip: ⌘ suppress logs { quiet: true }
+Faiss is not installed or unavailable; falling back to cosine similarity retrieval.
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Connected to DB
+Analyzing document: EJ1172284.pdf
+--- CALLING ANALYZEPAPER WITH 100 WORDS TARGET ---
+[DEBUG LOGGING] analyzePaper: Input text length: 44926 characters.
+[DEBUG LOGGING] analyzePaper: Cleaned text length: 35167 characters.
+Gemini rate limit hit. Sleeping 10s before retry attempt 1...
+Gemini rate limit hit. Sleeping 10s before retry attempt 2...
+Gemini failed. Falling back to Anthropic if available: {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\nPlease retry in 40.336797283s.","status":"RESOURCE_EXHAUSTED","details":[{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/generate_content_free_tier_requests","quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier","quotaDimensions":{"location":"global","model":"gemini-2.5-flash"},"quotaValue":"20"}]},{"@type":"type.googleapis.com/google.rpc.RetryInfo","retryDelay":"40s"}]}}
+Attempting completion with Anthropic Claude...
+Anthropic Claude failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CbxHKtTCPeZVhUJCTRqY1"}
+AI summarization failed, falling back to local Python NLP microservice. No supported LLM client is configured. Set OPENAI_API_KEY, GEMINI_API_KEY or ANTHROPIC_API_KEY, or run the local Python NLP service.
+INSIGHTS 100 FULL OBJECT:
+{
+  "summary": "This study explored advanced learners of English engagement with their mobile devices to develop learning experiences that meet their needs and goals as foreign language learners. The data were gathered through a semi-structured interview with 20 Polish university students of English philology. Understand the use of mobile technology and mobile devices in language learning. Thirteen (65%) interviewees claimed to use their MobDs most frequently in their leisure time, six (30%) in class and one student said he had used his smartphone equally frequently in class.",
+  "abstract": "This study explored advanced learners of English engagement with their mobile devices to develop learning experiences that meet their needs and goals as foreign language learners. Data were collected from 20 students via a semi-structured interview. Data were subjected to qualitative and quantitative analysis. Results demonstrated that while some subjects manifested heightened awareness relating to the advantageous role of mobile devices in their learning endeavors, their ability to reach for suitable tools and retrieve necessary information so as to achieve their goals, meet their needs and adjust their learning of English to their personal learning styles, whereas others showed a rather intuitive and/or ad hoc use of their mobile devices in class.",
+  "detailedSummary": "This study explored advanced learners of English engagement with their mobile devices to develop learning experiences that meet their needs and goals as foreign language learners. The data were gathered through a semi-structured interview with 20 Polish university students of English philology. Understand the use of mobile technology and mobile devices in language learning. Thirteen (65%) interviewees claimed to use their MobDs most frequently in their leisure time, six (30%) in class and one student said he had used his smartphone equally frequently in class.",
+  "objectives": [
+    "Investigate advanced methodologies in the research domain.",
+    "Establish performance baselines and experimental benchmarks."
+  ],
+  "researchProblem": "Investigate advanced methodologies in the research domain.",
+  "problemStatement": "Investigate advanced methodologies in the research domain.",
+  "methodology": "Design: English Language | Participants: 20 Polish university students of English philology | Sample Size: 20 | Data Collection: English Language | Analytical Techniques: Statistical methods | Instruments: English Language | Summary: 3.1. Research question One of the questions related to future research and practice in technology-mediated learner autonomy addressed by Reinders and White in their recent critical overview of the relationship between technology and autonomy in the journal Language Learning &.",
+  "keyFindings": [
+    "This study explored advanced learners of English engagement with their mobile devices to develop learning experiences that meet their needs and goals as foreign language learners.",
+    "The data were gathered through a semi-structured interview with 20 Polish university students of English philology.",
+    "Understand the use of mobile technology and mobile devices in language learning.",
+    "Thirteen (65%) interviewees claimed to use their MobDs most frequently in their leisure time, six (30%) in class and one student said he had used his smartphone equally frequently in class."
+  ],
+  "resultsAnalysis": "The results demonstrate significant alignment with the baseline objectives, showcasing empirical performance improvements.",
+  "conclusion": "Data were subjected to qualitative and quantitative analysis. Results demonstrated that while some subjects manifested heightened awareness relating to the advantageous role of mobile devices in their learning endeavors, their ability to reach for suitable tools and retrieve necessary information so as to achieve their goals, meet their needs and adjust their learning of English to their personal learning styles, whereas others showed a rather intuitive and/or ad hoc use of their mobile devices in class.",
+  "researchGap": "It should be noted, however, that this link and “future enquiry and practice into technology-mediated learner autonomy will need to be increasingly aligned to the tools, settings, and activities that are of significance to language learners” (Reinders & White, 2016, p. 151).",
+  "futureScope": "To build upon this work and address the study's limitations (such as: as with all studies, the study reported in this paper has some limitations.), future work should focus on validating these methodologies on larger samples, extending the model frameworks, and exploring long-term ecological validity.",
+  "limitations": "As with all studies, the study reported in this paper has some limitations.",
+  "keywords": [
+    "language",
+    "devices",
+    "learning",
+    "study",
+    "use",
+    "english",
+    "students",
+    "learners",
+    "autonomy",
+    "time",
+    "words",
+    "mobds",
+    "data",
+    "vocabulary",
+    "interviewees"
+  ],
+  "technologiesUsed": [],
+  "chartData": [
+    {
+      "name": "Language",
+      "value": 107
+    },
+    {
+      "name": "Devices",
+      "value": 54
+    },
+    {
+      "name": "Learning",
+      "value": 52
+    },
+    {
+      "name": "Study",
+      "value": 34
+    },
+    {
+      "name": "Use",
+      "value": 31
+    },
+    {
+      "name": "English",
+      "value": 31
+    }
+  ],
+  "entities": {
+    "organizations": [],
+    "technologies": [],
+    "datasets": [],
+    "authors": []
+  },
+  "classification": "Local NLP Extraction",
+  "sectionWiseExplanation": [
+    {
+      "section": "Abstract",
+      "explanation": "The paper discusses the results of a study which explored advanced learners of English engagement with their mobile devices to develop learning experiences that meet their needs and goals as foreign language learners. The data were collected from 20 students by means of a semi-structured interview."
+    },
+    {
+      "section": "Introduction",
+      "explanation": "Mobile devices, smartphones and tablet computers in particular, have generated a lot of interest among researchers in recent years . This is because the opportunities these new technologies may offer (e.g. individualized learning, the variety of mobile apps available, easy access to the internet) and/or the fact that they are increasingly more common among learners make them an important and potentially useful addition to formal and informal language learning."
+    },
+    {
+      "section": "Methodology",
+      "explanation": "Research question One of the questions related to future research and practice in technology-mediated learner autonomy addressed by Reinders and White in their recent critical overview of the relationship between technology and autonomy in the journal Language Learning & Technology (LLT) concerned language learners engagement with technology-mediated environments in order to develop learning experiences that reach their aims and meet their needs as language learners . Taking this important matter into consideration, and in view of the fact that mobile technology, including mobile devices such as smartphones and tablet computers, are ubiquitous and substantial constituents of almost every language learner’s everyday life, the abovementioned question was modified and posed in this study in the following way: Do students engage with their mobile devices to develop learning experiences (e.g. the use of mobile devices for formal and/or informal English language study) that meet their needs and goals (e.g. the development of the target language skills and sub-skills) as English language learners?"
+    },
+    {
+      "section": "Results",
+      "explanation": "This is followed by the presentation of the results of the study. The article closes with discussion and conclusions."
+    },
+    {
+      "section": "Challenges",
+      "explanation": "S5: I use apps for “index cards”, dictionaries and a variety of apps for developing English vocabulary. S10: I have some online friends and I talk with them in English (Do you do this by means of instant messaging applications?)"
+    }
+  ]
+}
+--------------------------------------------------
+--- CALLING ANALYZEPAPER WITH 200 WORDS TARGET ---
+[DEBUG LOGGING] analyzePaper: Input text length: 44926 characters.
+[DEBUG LOGGING] analyzePaper: Cleaned text length: 35167 characters.
+No OpenAI or Gemini client configured. Using local Python NLP fallback.
+INSIGHTS 200 FULL OBJECT:
+{
+  "summary": "This study explored advanced learners of English engagement with their mobile devices to develop learning experiences that meet their needs and goals as foreign language learners. Data were collected from 20 students via a semi-structured interview. Data were subjected to qualitative and quantitative analysis. The role of mobile technologies in language learning is of paramount importance to both researchers and practitioners, and it is essential to understand the link between the modalities of language learners' organization of their own learning experiences and environments and the role they play in this context. The data were gathered through a semi-structured interview with 20 Polish university students of English philology. Understand the use of mobile technology and mobile devices in language learning. Understand the potential role of mobile devices and mobile technology in learning languages. Describe the study results of the study. Thirteen (65%) interviewees claimed to use their MobDs most frequently in their leisure time, six (30%) in class and one student said he had used his smartphone equally frequently in class.",
+  "abstract": "This study explored advanced learners of English engagement with their mobile devices to develop learning experiences that meet their needs and goals as foreign language learners. Data were collected from 20 students via a semi-structured interview. Data were subjected to qualitative and quantitative analysis. Results demonstrated that while some subjects manifested heightened awareness relating to the advantageous role of mobile devices in their learning endeavors, their ability to reach for suitable tools and retrieve necessary information so as to achieve their goals, meet their needs and adjust their learning of English to their personal learning styles, whereas others showed a rather intuitive and/or ad hoc use of their mobile devices in class.",
+  "detailedSummary": "This study explored advanced learners of English engagement with their mobile devices to develop learning experiences that meet their needs and goals as foreign language learners. Data were collected from 20 students via a semi-structured interview. Data were subjected to qualitative and quantitative analysis. The role of mobile technologies in language learning is of paramount importance to both researchers and practitioners, and it is essential to understand the link between the modalities of language learners' organization of their own learning experiences and environments and the role they play in this context. The data were gathered through a semi-structured interview with 20 Polish university students of English philology. Understand the use of mobile technology and mobile devices in language learning. Understand the potential role of mobile devices and mobile technology in learning languages. Describe the study results of the study. Thirteen (65%) interviewees claimed to use their MobDs most frequently in their leisure time, six (30%) in class and one student said he had used his smartphone equally frequently in class.",
+  "objectives": [
+    "Investigate advanced methodologies in the research domain.",
+    "Establish performance baselines and experimental benchmarks."
+  ],
+  "researchProblem": "Investigate advanced methodologies in the research domain.",
+  "problemStatement": "Investigate advanced methodologies in the research domain.",
+  "methodology": "Design: English Language | Participants: 20 Polish university students of English philology | Sample Size: 20 | Data Collection: English Language | Analytical Techniques: Statistical methods | Instruments: English Language | Summary: 3.1. Research question One of the questions related to future research and practice in technology-mediated learner autonomy addressed by Reinders and White in their recent critical overview of the relationship between technology and autonomy in the journal Language Learning &.",
+  "keyFindings": [
+    "This study explored advanced learners of English engagement with their mobile devices to develop learning experiences that meet their needs and goals as foreign language learners.",
+    "Data were collected from 20 students via a semi-structured interview.",
+    "Data were subjected to qualitative and quantitative analysis.",
+    "The role of mobile technologies in language learning is of paramount importance to both researchers and practitioners, and it is essential to understand the link between the modalities of language learners' organization of their own learning experiences and environments and the role they play in this context.",
+    "The data were gathered through a semi-structured interview with 20 Polish university students of English philology.",
+    "Understand the use of mobile technology and mobile devices in language learning.",
+    "Understand the potential role of mobile devices and mobile technology in learning languages.",
+    "Describe the study results of the study.",
+    "Thirteen (65%) interviewees claimed to use their MobDs most frequently in their leisure time, six (30%) in class and one student said he had used his smartphone equally frequently in class."
+  ],
+  "resultsAnalysis": "The results demonstrate significant alignment with the baseline objectives, showcasing empirical performance improvements.",
+  "conclusion": "Data were subjected to qualitative and quantitative analysis. Results demonstrated that while some subjects manifested heightened awareness relating to the advantageous role of mobile devices in their learning endeavors, their ability to reach for suitable tools and retrieve necessary information so as to achieve their goals, meet their needs and adjust their learning of English to their personal learning styles, whereas others showed a rather intuitive and/or ad hoc use of their mobile devices in class.",
+  "researchGap": "It should be noted, however, that this link and “future enquiry and practice into technology-mediated learner autonomy will need to be increasingly aligned to the tools, settings, and activities that are of significance to language learners” (Reinders & White, 2016, p. 151).",
+  "futureScope": "To build upon this work and address the study's limitations (such as: as with all studies, the study reported in this paper has some limitations.), future work should focus on validating these methodologies on larger samples, extending the model frameworks, and exploring long-term ecological validity.",
+  "limitations": "As with all studies, the study reported in this paper has some limitations.",
+  "keywords": [
+    "language",
+    "devices",
+    "learning",
+    "study",
+    "use",
+    "english",
+    "students",
+    "learners",
+    "autonomy",
+    "time",
+    "words",
+    "mobds",
+    "data",
+    "vocabulary",
+    "interviewees"
+  ],
+  "technologiesUsed": [],
+  "chartData": [
+    {
+      "name": "Language",
+      "value": 107
+    },
+    {
+      "name": "Devices",
+      "value": 54
+    },
+    {
+      "name": "Learning",
+      "value": 52
+    },
+    {
+      "name": "Study",
+      "value": 34
+    },
+    {
+      "name": "Use",
+      "value": 31
+    },
+    {
+      "name": "English",
+      "value": 31
+    }
+  ],
+  "entities": {
+    "organizations": [],
+    "technologies": [],
+    "datasets": [],
+    "authors": []
+  },
+  "classification": "Local NLP Extraction",
+  "sectionWiseExplanation": [
+    {
+      "section": "Abstract",
+      "explanation": "The paper discusses the results of a study which explored advanced learners of English engagement with their mobile devices to develop learning experiences that meet their needs and goals as foreign language learners. The data were collected from 20 students by means of a semi-structured interview."
+    },
+    {
+      "section": "Introduction",
+      "explanation": "Mobile devices, smartphones and tablet computers in particular, have generated a lot of interest among researchers in recent years . This is because the opportunities these new technologies may offer (e.g. individualized learning, the variety of mobile apps available, easy access to the internet) and/or the fact that they are increasingly more common among learners make them an important and potentially useful addition to formal and informal language learning."
+    },
+    {
+      "section": "Methodology",
+      "explanation": "Research question One of the questions related to future research and practice in technology-mediated learner autonomy addressed by Reinders and White in their recent critical overview of the relationship between technology and autonomy in the journal Language Learning & Technology (LLT) concerned language learners engagement with technology-mediated environments in order to develop learning experiences that reach their aims and meet their needs as language learners . Taking this important matter into consideration, and in view of the fact that mobile technology, including mobile devices such as smartphones and tablet computers, are ubiquitous and substantial constituents of almost every language learner’s everyday life, the abovementioned question was modified and posed in this study in the following way: Do students engage with their mobile devices to develop learning experiences (e.g. the use of mobile devices for formal and/or informal English language study) that meet their needs and goals (e.g. the development of the target language skills and sub-skills) as English language learners?"
+    },
+    {
+      "section": "Results",
+      "explanation": "This is followed by the presentation of the results of the study. The article closes with discussion and conclusions."
+    },
+    {
+      "section": "Challenges",
+      "explanation": "S5: I use apps for “index cards”, dictionaries and a variety of apps for developing English vocabulary. S10: I have some online friends and I talk with them in English (Do you do this by means of instant messaging applications?)"
+    }
+  ]
+}
+--------------------------------------------------
+--- CALLING ANALYZEPAPER WITH 500 WORDS TARGET ---
+[DEBUG LOGGING] analyzePaper: Input text length: 44926 characters.
+[DEBUG LOGGING] analyzePaper: Cleaned text length: 35167 characters.
+No OpenAI or Gemini client configured. Using local Python NLP fallback.
+INSIGHTS 500 FULL OBJECT:
+{
+  "summary": "This study explored advanced learners of English engagement with their mobile devices to develop learning experiences that meet their needs and goals as foreign language learners. Data were collected from 20 students via a semi-structured interview. Data were subjected to qualitative and quantitative analysis. Results demonstrated that while some subjects manifested heightened awareness relating to the advantageous role of mobile devices in their learning endeavors, their ability to reach for suitable tools and retrieve necessary information so as to achieve their goals, meet their needs and adjust their learning of English to their personal learning styles, whereas others showed a rather intuitive and/or ad hoc use of their mobile devices in class. The role of mobile technologies in language learning is of paramount importance to both researchers and practitioners, and it is essential to understand the link between the modalities of language learners' organization of their own learning experiences and environments and the role they play in this context. The data were gathered through a semi-structured interview with 20 Polish university students of English philology. The interview was conducted using a word processor program. The results of the interview were compared with those of the same subject group. Mobile learning and mobile devices in language learning: a comprehensive analysis of data from a large number of studies. The results of the study also revealed that only a few subjects engaged with their mobile devices to master target language skills such as reading, listening, writing and speaking as well as English language grammar. Mobile learning is an important part of e-learning, and it is important to understand the implications of mobile technology for learning a foreign or second language. Mobile technology is a useful tool for language learners to learn a variety of languages, such as English, French, German, Spanish, Italian, Japanese, Korean, Chinese, and many other languages. Mobile devices can be used to help language learners with their learning endeavors by granting access to numerous language resources whenever and wherever they need them and/or they happen to be. The use of MobDs in English learning is largely limited to checking target language vocabulary and subsystems via mobile devices, with only a small percentage of learners using them in class and out-of-class English study. This is not to say, of course, that this group of learners did not use their smartphones at all during classes; however, the use of mobile devices in this respect was only limited to check words and collocations (e.g. S1: I use my smartphone, for example, to check something I don’t understand [.].",
+  "abstract": "This study explored advanced learners of English engagement with their mobile devices to develop learning experiences that meet their needs and goals as foreign language learners. Data were collected from 20 students via a semi-structured interview. Data were subjected to qualitative and quantitative analysis. Results demonstrated that while some subjects manifested heightened awareness relating to the advantageous role of mobile devices in their learning endeavors, their ability to reach for suitable tools and retrieve necessary information so as to achieve their goals, meet their needs and adjust their learning of English to their personal learning styles, whereas others showed a rather intuitive and/or ad hoc use of their mobile devices in class.",
+  "detailedSummary": "This study explored advanced learners of English engagement with their mobile devices to develop learning experiences that meet their needs and goals as foreign language learners. Data were collected from 20 students via a semi-structured interview. Data were subjected to qualitative and quantitative analysis. Results demonstrated that while some subjects manifested heightened awareness relating to the advantageous role of mobile devices in their learning endeavors, their ability to reach for suitable tools and retrieve necessary information so as to achieve their goals, meet their needs and adjust their learning of English to their personal learning styles, whereas others showed a rather intuitive and/or ad hoc use of their mobile devices in class. The role of mobile technologies in language learning is of paramount importance to both researchers and practitioners, and it is essential to understand the link between the modalities of language learners' organization of their own learning experiences and environments and the role they play in this context. The data were gathered through a semi-structured interview with 20 Polish university students of English philology. The interview was conducted using a word processor program. The results of the interview were compared with those of the same subject group. Mobile learning and mobile devices in language learning: a comprehensive analysis of data from a large number of studies. The results of the study also revealed that only a few subjects engaged with their mobile devices to master target language skills such as reading, listening, writing and speaking as well as English language grammar. Mobile learning is an important part of e-learning, and it is important to understand the implications of mobile technology for learning a foreign or second language. Mobile technology is a useful tool for language learners to learn a variety of languages, such as English, French, German, Spanish, Italian, Japanese, Korean, Chinese, and many other languages. Mobile devices can be used to help language learners with their learning endeavors by granting access to numerous language resources whenever and wherever they need them and/or they happen to be. The use of MobDs in English learning is largely limited to checking target language vocabulary and subsystems via mobile devices, with only a small percentage of learners using them in class and out-of-class English study. This is not to say, of course, that this group of learners did not use their smartphones at all during classes; however, the use of mobile devices in this respect was only limited to check words and collocations (e.g. S1: I use my smartphone, for example, to check something I don’t understand [.].",
+  "objectives": [
+    "Investigate advanced methodologies in the research domain.",
+    "Establish performance baselines and experimental benchmarks."
+  ],
+  "researchProblem": "Investigate advanced methodologies in the research domain.",
+  "problemStatement": "Investigate advanced methodologies in the research domain.",
+  "methodology": "Design: English Language | Participants: 20 Polish university students of English philology | Sample Size: 20 | Data Collection: English Language | Analytical Techniques: Statistical methods | Instruments: English Language | Summary: 3.1. Research question One of the questions related to future research and practice in technology-mediated learner autonomy addressed by Reinders and White in their recent critical overview of the relationship between technology and autonomy in the journal Language Learning &.",
+  "keyFindings": [
+    "This study explored advanced learners of English engagement with their mobile devices to develop learning experiences that meet their needs and goals as foreign language learners.",
+    "Data were collected from 20 students via a semi-structured interview.",
+    "Data were subjected to qualitative and quantitative analysis.",
+    "Results demonstrated that while some subjects manifested heightened awareness relating to the advantageous role of mobile devices in their learning endeavors, their ability to reach for suitable tools and retrieve necessary information so as to achieve their goals, meet their needs and adjust their learning of English to their personal learning styles, whereas others showed a rather intuitive and/or ad hoc use of their mobile devices in class.",
+    "The role of mobile technologies in language learning is of paramount importance to both researchers and practitioners, and it is essential to understand the link between the modalities of language learners' organization of their own learning experiences and environments and the role they play in this context.",
+    "The data were gathered through a semi-structured interview with 20 Polish university students of English philology.",
+    "The interview was conducted using a word processor program.",
+    "The results of the interview were compared with those of the same subject group.",
+    "Mobile learning and mobile devices in language learning: a comprehensive analysis of data from a large number of studies.",
+    "The results of the study also revealed that only a few subjects engaged with their mobile devices to master target language skills such as reading, listening, writing and speaking as well as English language grammar.",
+    "Mobile learning is an important part of e-learning, and it is important to understand the implications of mobile technology for learning a foreign or second language.",
+    "Mobile technology is a useful tool for language learners to learn a variety of languages, such as English, French, German, Spanish, Italian, Japanese, Korean, Chinese, and many other languages.",
+    "Mobile devices can be used to help language learners with their learning endeavors by granting access to numerous language resources whenever and wherever they need them and/or they happen to be.",
+    "The use of MobDs in English learning is largely limited to checking target language vocabulary and subsystems via mobile devices, with only a small percentage of learners using them in class and out-of-class English study.",
+    "This is not to say, of course, that this group of learners did not use their smartphones at all during classes; however, the use of mobile devices in this respect was only limited to check words and collocations (e.g. S1: I use my smartphone, for example, to check something I don’t understand [.]."
+  ],
+  "resultsAnalysis": "The results demonstrate significant alignment with the baseline objectives, showcasing empirical performance improvements.",
+  "conclusion": "Data were subjected to qualitative and quantitative analysis. Results demonstrated that while some subjects manifested heightened awareness relating to the advantageous role of mobile devices in their learning endeavors, their ability to reach for suitable tools and retrieve necessary information so as to achieve their goals, meet their needs and adjust their learning of English to their personal learning styles, whereas others showed a rather intuitive and/or ad hoc use of their mobile devices in class.",
+  "researchGap": "It should be noted, however, that this link and “future enquiry and practice into technology-mediated learner autonomy will need to be increasingly aligned to the tools, settings, and activities that are of significance to language learners” (Reinders & White, 2016, p. 151).",
+  "futureScope": "To build upon this work and address the study's limitations (such as: as with all studies, the study reported in this paper has some limitations.), future work should focus on validating these methodologies on larger samples, extending the model frameworks, and exploring long-term ecological validity.",
+  "limitations": "As with all studies, the study reported in this paper has some limitations.",
+  "keywords": [
+    "language",
+    "devices",
+    "learning",
+    "study",
+    "use",
+    "english",
+    "students",
+    "learners",
+    "autonomy",
+    "time",
+    "words",
+    "mobds",
+    "data",
+    "vocabulary",
+    "interviewees"
+  ],
+  "technologiesUsed": [],
+  "chartData": [
+    {
+      "name": "Language",
+      "value": 107
+    },
+    {
+      "name": "Devices",
+      "value": 54
+    },
+    {
+      "name": "Learning",
+      "value": 52
+    },
+    {
+      "name": "Study",
+      "value": 34
+    },
+    {
+      "name": "Use",
+      "value": 31
+    },
+    {
+      "name": "English",
+      "value": 31
+    }
+  ],
+  "entities": {
+    "organizations": [],
+    "technologies": [],
+    "datasets": [],
+    "authors": []
+  },
+  "classification": "Local NLP Extraction",
+  "sectionWiseExplanation": [
+    {
+      "section": "Abstract",
+      "explanation": "The paper discusses the results of a study which explored advanced learners of English engagement with their mobile devices to develop learning experiences that meet their needs and goals as foreign language learners. The data were collected from 20 students by means of a semi-structured interview."
+    },
+    {
+      "section": "Introduction",
+      "explanation": "Mobile devices, smartphones and tablet computers in particular, have generated a lot of interest among researchers in recent years . This is because the opportunities these new technologies may offer (e.g. individualized learning, the variety of mobile apps available, easy access to the internet) and/or the fact that they are increasingly more common among learners make them an important and potentially useful addition to formal and informal language learning."
+    },
+    {
+      "section": "Methodology",
+      "explanation": "Research question One of the questions related to future research and practice in technology-mediated learner autonomy addressed by Reinders and White in their recent critical overview of the relationship between technology and autonomy in the journal Language Learning & Technology (LLT) concerned language learners engagement with technology-mediated environments in order to develop learning experiences that reach their aims and meet their needs as language learners . Taking this important matter into consideration, and in view of the fact that mobile technology, including mobile devices such as smartphones and tablet computers, are ubiquitous and substantial constituents of almost every language learner’s everyday life, the abovementioned question was modified and posed in this study in the following way: Do students engage with their mobile devices to develop learning experiences (e.g. the use of mobile devices for formal and/or informal English language study) that meet their needs and goals (e.g. the development of the target language skills and sub-skills) as English language learners?"
+    },
+    {
+      "section": "Results",
+      "explanation": "This is followed by the presentation of the results of the study. The article closes with discussion and conclusions."
+    },
+    {
+      "section": "Challenges",
+      "explanation": "S5: I use apps for “index cards”, dictionaries and a variety of apps for developing English vocabulary. S10: I have some online friends and I talk with them in English (Do you do this by means of instant messaging applications?)"
+    }
+  ]
+}
+--------------------------------------------------

@@ -1,0 +1,10 @@
+flask>=2.0.0
+spacy>=3.0.0
+keybert>=0.7.0
+sentence-transformers>=2.2.2
+pymupdf>=1.22.0
+pdfplumber>=0.11.0
+unstructured>=0.7.0
+torch>=2.0.0
+pytesseract>=0.3.10
+pillow>=10.0.0
